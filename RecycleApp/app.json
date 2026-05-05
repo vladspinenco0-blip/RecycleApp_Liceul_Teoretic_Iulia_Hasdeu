@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "RecycleApp",
+    "slug": "recycle-app",
+    "version": "1.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "jsEngine": "hermes",
+    "newArchEnabled": false,
+    "ios": {
+      "newArchEnabled": false
+    },
+    "android": {
+      "newArchEnabled": false,
+      "package": "com.vlad20spppp.recycleapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d3faf575-409b-4dd4-adf6-7945cc91161e"
+      }
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "users": [
+    {
+      "id": "user_demo",
+      "email": "demo@recycle.app",
+      "name": "Eco Friend",
+      "city": "Chisinau",
+      "streakDays": 12,
+      "currentPointsBalance": 90,
+      "totalPointsEarned": 476,
+      "pointsGoal": 500,
+      "joinedAt": "2026-03-01T09:00:00.000Z"
+    },
+    {
+      "id": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "email": "vladspinenco0@gmail.com",
+      "name": "Vladspinenco0",
+      "city": "Chisinau",
+      "streakDays": 1,
+      "currentPointsBalance": 90,
+      "totalPointsEarned": 90,
+      "pointsGoal": 500,
+      "joinedAt": "2026-04-29T20:12:46.126Z"
+    },
+    {
+      "id": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "email": "a@gmail.com",
+      "name": "A",
+      "city": "Chisinau",
+      "streakDays": 1,
+      "currentPointsBalance": 94,
+      "totalPointsEarned": 94,
+      "pointsGoal": 500,
+      "joinedAt": "2026-04-30T19:06:18.968Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "099dd37c17b7c2c41a611d1160eaa44dba398e8bab8a6eaf",
+      "userId": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "createdAt": "2026-04-29T20:12:46.127Z"
+    },
+    {
+      "token": "a18ca6280d3f677298596c35fb86e6cf1faa41d87ee68a9f",
+      "userId": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "createdAt": "2026-04-29T20:13:28.794Z"
+    },
+    {
+      "token": "58a35ae38eeb336d6d67622df54511b4623208e6a63812ea",
+      "userId": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "createdAt": "2026-04-30T18:42:40.298Z"
+    },
+    {
+      "token": "6a5d3aca676473dfecd9d685926aca7fc8e56fe3e74f42ac",
+      "userId": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "createdAt": "2026-04-30T19:03:56.732Z"
+    },
+    {
+      "token": "b727ee8716c34ac632ecc4919b2c1e22b42a07d02f6db4f6",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "createdAt": "2026-04-30T19:06:18.968Z"
+    },
+    {
+      "token": "5b16b9fb77bef02ca57759c2befc79a07cd9dfd0f233c283",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "createdAt": "2026-05-04T18:17:40.152Z"
+    },
+    {
+      "token": "933fa535984348ef704df481bbd2d893b9e8f33f95af9357",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "createdAt": "2026-05-04T19:32:31.097Z"
+    },
+    {
+      "token": "d7e97714b8922fe423ab2182cbf3497afc95a44b21173226",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "createdAt": "2026-05-04T19:52:37.327Z"
+    },
+    {
+      "token": "bb647f0a2b00696596569a09fd096d6bf94b48c12d126e09",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "createdAt": "2026-05-04T20:07:09.786Z"
+    },
+    {
+      "token": "48b1fd73e01e0e88d9d1663e438d265b9a82013c46f84afe",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "createdAt": "2026-05-05T17:47:59.429Z"
+    },
+    {
+      "token": "dc1bcb396b9d6f79e7e0d3543e9745fa5b9386f5d42e5f5f",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "createdAt": "2026-05-05T17:51:31.042Z"
+    }
+  ],
+  "shops": [
+    {
+      "id": "shop_1",
+      "name": "Linnela",
+      "type": "Grocery Store",
+      "address": "Str IDK-Where nr.1",
+      "hours": "8:00-22:00",
+      "color": "#E8001C",
+      "rewardText": "10 bonus points for each valid return"
+    },
+    {
+      "id": "shop_2",
+      "name": "Nr1",
+      "type": "Grocery Store",
+      "address": "Str IDK-There nr.2",
+      "hours": "8:00-22:00",
+      "color": "#FF6B00",
+      "rewardText": "5% discount on eco products"
+    },
+    {
+      "id": "shop_3",
+      "name": "Stapinul Mesei",
+      "type": "Coffee Shop",
+      "address": "Nr.3, Moscova Avenue",
+      "hours": "7:00-22:00",
+      "color": "#8B4513",
+      "rewardText": "Free reusable cup upgrade"
+    },
+    {
+      "id": "shop_4",
+      "name": "GreenMart",
+      "type": "Eco Store",
+      "address": "Str. Puskin nr.5",
+      "hours": "9:00-21:00",
+      "color": "#2D9B5A",
+      "rewardText": "Double points on Sundays"
+    }
+  ],
+  "recyclingPoints": [
+    {
+      "id": "point_1",
+      "name": "Takwil",
+      "address": "Str. Sudureni, Chisinau",
+      "lat": 47.024,
+      "lng": 28.832,
+      "acceptedWasteTypes": [
+        "plastic",
+        "paper",
+        "metal",
+        "glass"
+      ]
+    },
+    {
+      "id": "point_2",
+      "name": "Park Alenb",
+      "address": "Str. Alenb, Chisinau",
+      "lat": 47.026,
+      "lng": 28.835,
+      "acceptedWasteTypes": [
+        "plastic",
+        "paper",
+        "glass"
+      ]
+    },
+    {
+      "id": "point_3",
+      "name": "Residential R. Point",
+      "address": "Str. Valdescu, Chisinau",
+      "lat": 47.022,
+      "lng": 28.838,
+      "acceptedWasteTypes": [
+        "plastic",
+        "paper",
+        "metal",
+        "glass",
+        "electronics"
+      ]
+    }
+  ],
+  "wasteCatalog": [
+    {
+      "id": "plastic",
+      "name": "Plastic",
+      "icon": "water-outline",
+      "color": "#4ECDC4",
+      "binColor": "Yellow",
+      "pointsPerKg": 20,
+      "description": "PET bottles, detergent containers and most light packaging.",
+      "keywords": [
+        "plastic",
+        "pet",
+        "bottle",
+        "container",
+        "packaging"
+      ],
+      "sortRule": "Rinse lightly, flatten bottles and remove excess liquid."
+    },
+    {
+      "id": "paper",
+      "name": "Cardboard",
+      "icon": "cube-outline",
+      "color": "#F4A261",
+      "binColor": "Blue",
+      "pointsPerKg": 10,
+      "description": "Boxes, cartons, paper bags and clean paper packaging.",
+      "keywords": [
+        "paper",
+        "cardboard",
+        "box",
+        "carton",
+        "bag"
+      ],
+      "sortRule": "Keep it dry and fold large boxes to save space."
+    },
+    {
+      "id": "metal",
+      "name": "Metal",
+      "icon": "beer-outline",
+      "color": "#E76F51",
+      "binColor": "Yellow",
+      "pointsPerKg": 25,
+      "description": "Aluminium cans, food tins and small metal packaging.",
+      "keywords": [
+        "metal",
+        "can",
+        "aluminium",
+        "aluminum",
+        "tin"
+      ],
+      "sortRule": "Empty and crush cans when possible."
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "icon": "wine-outline",
+      "color": "#2A9D8F",
+      "binColor": "Green",
+      "pointsPerKg": 15,
+      "description": "Glass bottles and jars without heavy contamination.",
+      "keywords": [
+        "glass",
+        "jar",
+        "bottle"
+      ],
+      "sortRule": "Remove lids if possible and avoid mixing ceramics."
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "icon": "phone-portrait-outline",
+      "color": "#6C63FF",
+      "binColor": "Special collection",
+      "pointsPerKg": 40,
+      "description": "Old phones, cables, tablets and small gadgets.",
+      "keywords": [
+        "electronics",
+        "phone",
+        "tablet",
+        "charger",
+        "cable",
+        "gadget"
+      ],
+      "sortRule": "Deliver only to special collection points or partner stores."
+    }
+  ],
+  "recycledItems": [
+    {
+      "id": "rec_1",
+      "userId": "user_demo",
+      "wasteTypeId": "plastic",
+      "weightKg": 2.5,
+      "pointsEarned": 50,
+      "pointId": "point_1",
+      "createdAt": "2026-04-26T10:15:00.000Z",
+      "source": "qr-scan"
+    },
+    {
+      "id": "rec_2",
+      "userId": "user_demo",
+      "wasteTypeId": "paper",
+      "weightKg": 1,
+      "pointsEarned": 10,
+      "pointId": "point_1",
+      "createdAt": "2026-04-23T08:10:00.000Z",
+      "source": "manual"
+    },
+    {
+      "id": "rec_3",
+      "userId": "user_demo",
+      "wasteTypeId": "metal",
+      "weightKg": 0.5,
+      "pointsEarned": 13,
+      "pointId": "point_2",
+      "createdAt": "2026-04-21T17:45:00.000Z",
+      "source": "qr-scan"
+    },
+    {
+      "id": "rec_4",
+      "userId": "user_demo",
+      "wasteTypeId": "glass",
+      "weightKg": 3,
+      "pointsEarned": 45,
+      "pointId": "point_2",
+      "createdAt": "2026-04-14T11:00:00.000Z",
+      "source": "manual"
+    },
+    {
+      "id": "rec_5",
+      "userId": "user_demo",
+      "wasteTypeId": "electronics",
+      "weightKg": 2,
+      "pointsEarned": 80,
+      "pointId": "point_3",
+      "createdAt": "2026-04-10T12:30:00.000Z",
+      "source": "partner-store"
+    },
+    {
+      "id": "rec_6",
+      "userId": "user_demo",
+      "wasteTypeId": "electronics",
+      "weightKg": 1.2,
+      "pointsEarned": 48,
+      "pointId": "point_3",
+      "createdAt": "2026-03-10T12:10:00.000Z",
+      "source": "partner-store"
+    },
+    {
+      "id": "rec_7",
+      "userId": "user_demo",
+      "wasteTypeId": "plastic",
+      "weightKg": 4,
+      "pointsEarned": 80,
+      "pointId": "point_3",
+      "createdAt": "2026-02-18T10:00:00.000Z",
+      "source": "qr-scan"
+    },
+    {
+      "id": "rec_8",
+      "userId": "user_demo",
+      "wasteTypeId": "paper",
+      "weightKg": 6,
+      "pointsEarned": 60,
+      "pointId": "point_2",
+      "createdAt": "2025-11-07T09:00:00.000Z",
+      "source": "manual"
+    },
+    {
+      "id": "rec_9",
+      "userId": "user_demo",
+      "wasteTypeId": "metal",
+      "weightKg": 3.5,
+      "pointsEarned": 88,
+      "pointId": "point_1",
+      "createdAt": "2025-08-16T09:00:00.000Z",
+      "source": "qr-scan"
+    },
+    {
+      "id": "rec_10",
+      "userId": "user_demo",
+      "wasteTypeId": "glass",
+      "weightKg": 1.5,
+      "pointsEarned": 23,
+      "pointId": "point_1",
+      "createdAt": "2024-12-10T10:30:00.000Z",
+      "source": "manual"
+    },
+    {
+      "id": "rec_11",
+      "userId": "user_demo",
+      "wasteTypeId": "electronics",
+      "weightKg": 2,
+      "pointsEarned": 80,
+      "pointId": "point_3",
+      "createdAt": "2024-05-14T15:00:00.000Z",
+      "source": "partner-store"
+    },
+    {
+      "id": "rec_91f8b767-4fde-414e-a0aa-d4d5884ec55b",
+      "userId": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "wasteTypeId": "plastic",
+      "weightKg": 1.5,
+      "pointsEarned": 30,
+      "pointId": "point_1",
+      "createdAt": "2026-04-29T20:13:16.205Z",
+      "source": "qr-scan"
+    },
+    {
+      "id": "rec_dc182d43-892e-4647-9752-fd389268c0fc",
+      "userId": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "wasteTypeId": "plastic",
+      "weightKg": 1.5,
+      "pointsEarned": 30,
+      "pointId": "point_1",
+      "createdAt": "2026-04-30T18:42:54.903Z",
+      "source": "qr-scan"
+    },
+    {
+      "id": "rec_6696314c-e0c9-47e3-b481-d35489339dfa",
+      "userId": "user_66cec490-0ba6-4385-80bd-859eedfa9ddb",
+      "wasteTypeId": "plastic",
+      "weightKg": 1.5,
+      "pointsEarned": 30,
+      "pointId": "point_1",
+      "createdAt": "2026-04-30T19:04:12.985Z",
+      "source": "qr-scan"
+    },
+    {
+      "id": "rec_f007cf26-673a-4aa6-93b5-ce05807bc199",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "plastic",
+      "weightKg": 0.5,
+      "pointsEarned": 10,
+      "pointId": "point_1",
+      "createdAt": "2026-05-04T19:32:58.862Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_b191a2e9-a438-43db-a5c8-cbd2f9cad4b2",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "plastic",
+      "weightKg": 0.5,
+      "pointsEarned": 10,
+      "pointId": "point_1",
+      "createdAt": "2026-05-04T19:51:30.762Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_f6bfc556-5023-48c1-a206-6d403bfc5575",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-04T20:07:19.264Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_a7223c9e-b1c6-4021-89ec-b249d3943efc",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-04T20:07:31.905Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_f17d6c58-c98e-4921-b724-66edf14851ca",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "plastic",
+      "weightKg": 0.5,
+      "pointsEarned": 10,
+      "pointId": "point_1",
+      "createdAt": "2026-05-04T20:07:39.687Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_ae6116c5-7e41-474e-ae94-390ecf93c881",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-05T17:48:07.406Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_be153e98-faa3-48c1-b689-6fc800702842",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-05T17:49:25.026Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_48aebfc8-03b0-4b53-b116-338303215dfe",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-05T17:49:59.948Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_6f26f585-6d99-4a97-9915-d26fad2b0989",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-05T17:50:27.740Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_61d9ccc5-fdf9-4a43-af1e-349ebe92face",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-05T17:50:38.324Z",
+      "source": "camera-scan"
+    },
+    {
+      "id": "rec_d4f66f87-e2bf-4e72-bad2-fd193d4ed386",
+      "userId": "user_5b8ebfb6-977f-4c2f-88a5-acb7182a5b01",
+      "wasteTypeId": "glass",
+      "weightKg": 0.5,
+      "pointsEarned": 8,
+      "pointId": "point_1",
+      "createdAt": "2026-05-05T18:23:55.183Z",
+      "source": "camera-scan"
+    }
+  ]
+}

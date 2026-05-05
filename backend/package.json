@@ -1,0 +1,11 @@
+{
+  "name": "recycle-app-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple backend API for the RecycleApp mobile frontend",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "reset-data": "node src/reset-db.js"
+  }
+}
